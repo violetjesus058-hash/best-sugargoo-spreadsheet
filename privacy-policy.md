@@ -1,6 +1,7 @@
 ---
-title: Best Sugargoo Spreadsheet Privacy Policy
-description: Privacy Policy for Best Sugargoo Spreadsheet, an independent navigation site.
+title: "Privacy Policy | Best Sugargoo Spreadsheet"
+description: "Privacy Policy for Best Sugargoo Spreadsheet, an independent navigation site."
+aside: false
 ---
 # Privacy Policy
 
