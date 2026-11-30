@@ -30,6 +30,7 @@ body{font-family:"Helvetica Neue",Arial,sans-serif}
 .bs-small{margin-top:18px;color:var(--g);font-size:.85rem;max-width:760px}
 .bs-dark{background:var(--k);color:#fff;margin:0 -20px;padding:44px 20px;border-top:0}
 .bs-dark .bs-head h2{color:#fff}
+.bs-check,.bs-check li{list-style:none!important}.bs-check{padding:0!important;margin:0!important}.bs-check li,.bs-check li+li{margin:0!important}.bs-check li::marker{content:none}
 .bs-check{counter-reset:c;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
 .bs-check li{counter-increment:c;padding:16px;border:1px solid #333;border-radius:12px;color:#ccc;font-size:.92rem;margin:0}
 .bs-check li::before{content:counter(c);display:block;font-size:1.6rem;font-weight:900;color:var(--o)}
