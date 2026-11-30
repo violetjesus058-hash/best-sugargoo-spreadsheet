@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 const hostname = 'https://best-sugargoo-spreadsheet.com'
 const siteName = "Best Sugargoo Spreadsheet"
-const siteTitle = "Best Sugargoo Spreadsheet | Curated Picks: Under $20, Winter Heat & Summer Staples"
-const siteDescription = "Hand-organised Sugargoo shortcuts: the best under-$20 finds, winter essentials, summer staples, sneakers and bags. Short lists, one click each, no endless scrolling."
+const siteTitle = "Best Sugargoo Spreadsheet 2027: Curated Picks Under $20"
+const siteDescription = "Curated Sugargoo spreadsheet for 2027: the best finds under $20, winter essentials, summer staples, sneakers and bags. Short lists, one click each, plus a first-order guide."
 
 // Canonical policy: root is "/", every other page has NO trailing slash
 // (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).

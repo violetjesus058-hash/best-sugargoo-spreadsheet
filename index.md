@@ -1,6 +1,6 @@
 ---
-title: "Best Sugargoo Spreadsheet | Curated Picks: Under $20, Winter Heat & Summer Staples"
-description: "Hand-organised Sugargoo shortcuts: the best under-$20 finds, winter essentials, summer staples, sneakers and bags. Short lists, one click each, no endless scrolling."
+title: "Best Sugargoo Spreadsheet 2027: Curated Picks Under $20"
+description: "Curated Sugargoo spreadsheet for 2027: the best finds under $20, winter essentials, summer staples, sneakers and bags. Short lists, one click each, plus a first-order guide."
 aside: false
 head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Is this the official Sugargoo site?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Best Sugargoo Spreadsheet is an independent navigation site and does not sell products or process orders or payments.\"}}, {\"@type\": \"Question\", \"name\": \"Why only a few links per list?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Short lists are faster to use. For everything else, open the full directory or change filters on the destination.\"}}, {\"@type\": \"Question\", \"name\": \"Are these the best-selling items?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The directory has no real sales data. The lists are filter presets, and \\\"best\\\" here means a useful starting point, not a guaranteed top seller.\"}}, {\"@type\": \"Question\", \"name\": \"Do filters combine?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Different filters combine with AND, and several values inside one filter combine with OR. For example, tees,shorts in summer shows tees or shorts that suit summer.\"}}]}"]]
 ---
