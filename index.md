@@ -7,7 +7,7 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <div class="bs-page">
 <header class="bs-hero">
 <p class="bs-tag">SUGARGOO · CURATED SHORTCUTS</p>
-<h1>The <mark>short list</mark> for your Sugargoo haul</h1>
+<h1>Best Sugargoo Spreadsheet: the <mark>short list</mark> for your haul</h1>
 <p class="bs-lead">Eight focused collections instead of one giant sheet. Pick a list, tap a link, and the Sugargoo view opens already filtered.</p>
 <a class="bs-go" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=best_sugargoo&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Skip the lists: open all finds ↗</a>
 </header>

@@ -10,9 +10,9 @@ body{font-family:"Helvetica Neue",Arial,sans-serif}
 .bs-page{max-width:1080px;margin:0 auto;padding:0 20px 30px;color:var(--k);line-height:1.6}
 .bs-hero{padding:64px 0 48px;text-align:center}
 .bs-tag{font-size:.75rem;font-weight:800;letter-spacing:.22em;color:var(--g);margin:0}
-.bs-hero h1{border:0;margin:14px 0;font-size:clamp(2.4rem,7vw,5rem);line-height:1;letter-spacing:-.05em;font-weight:900;text-transform:uppercase}
+.bs-hero h1{border:0;margin:14px 0;font-size:clamp(2rem,5.2vw,3.7rem);line-height:1.02;letter-spacing:-.045em;font-weight:900;text-transform:uppercase}
 .bs-hero mark{background:var(--o);color:#fff;padding:0 .15em;transform:skew(-6deg);display:inline-block}
-.bs-lead{text-align:center;max-width:600px;margin:18px auto 26px;color:var(--g);font-size:1.08rem}
+.bs-lead{text-align:center;max-width:600px;margin:18px auto 26px!important;color:var(--g);font-size:1.08rem}
 .bs-go{display:inline-block;background:var(--k);color:#fff!important;padding:14px 22px;font-weight:800;text-decoration:none!important;border-radius:999px}
 .bs-go:hover{background:var(--o)}
 .bs-sec{padding:44px 0;border-top:2px solid var(--k)}
