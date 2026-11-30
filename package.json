@@ -1,7 +1,7 @@
 {
-  "name": "oopbuy-spreadsheet-budget",
+  "name": "best-sugargoo-spreadsheet",
   "version": "1.0.0",
-  "description": "Oopbuy Spreadsheet budget data and navigation directory",
+  "description": "Hand-organised Sugargoo shortcuts: the best under-$20 finds, winter essentials, summer staples, sneakers and bags. Short lists, one click each, no endless scrolling.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",
