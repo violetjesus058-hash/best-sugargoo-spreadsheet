@@ -53,6 +53,17 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 
 <section class="bs-sec bs-disc"><p><b>Independent navigation site.</b> Best Sugargoo Spreadsheet does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. Links open a third-party directory with the Sugargoo platform selected. Prices, availability, images, sizing and fees can change. Brand names and images belong to their owners. No official partnership, authenticity guarantee or purchase protection is claimed.</p></section>
 
+<section class="gd-comm gd gd-poster" id="community">
+<h2>Community and support</h2>
+<p>Looking for a specific product, or need a hand after you have ordered? Join our Discord community and ask.</p>
+<div class="gd-cards">
+<div><b>Find a product</b><span>Tell us what you are after, with a budget and size, and get pointers to the right category or filter.</span></div>
+<div><b>After-sales questions</b><span>Talk through a QC photo, an exchange, a delayed parcel or a customs notice with people who have been through it.</span></div>
+<div><b>Shipping and cost</b><span>Ask how weight, lines and consolidation work before you pay for international shipping.</span></div>
+</div>
+<p class="gd-cta"><a class="gd-btn" href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Join the Discord community ↗</a></p>
+<p class="gd-small">The Discord is a community space. We cannot see your orders, issue refunds or speak for any shopping agent. For an order-specific issue, contact the platform's own support first, and never post passwords, payment details or your full address.</p>
+</section>
 <section class="gd-teaser gd gd-poster" id="how-it-works">
 <h2>How a shopping agent works</h2>
 <p>Before you open a list, know what happens after you click. Four steps, no jargon.</p>
@@ -60,5 +71,5 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
 </section>
 
-<footer class="bs-foot"><strong>Best Sugargoo Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=best_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
+<footer class="bs-foot"><strong>Best Sugargoo Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=best_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>
