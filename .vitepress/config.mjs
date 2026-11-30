@@ -53,6 +53,7 @@ export default defineConfig({
       { text: "Winter", link: "https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&season=winter&utm_source=best_sugargoo&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "Summer", link: "https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&season=summer&utm_source=best_sugargoo&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=sugargoo&utm_source=best_sugargoo&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Guide", link: "/guide" },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,

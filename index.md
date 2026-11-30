@@ -53,5 +53,12 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 
 <section class="bs-sec bs-disc"><p><b>Independent navigation site.</b> Best Sugargoo Spreadsheet does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. Links open a third-party directory with the Sugargoo platform selected. Prices, availability, images, sizing and fees can change. Brand names and images belong to their owners. No official partnership, authenticity guarantee or purchase protection is claimed.</p></section>
 
-<footer class="bs-foot"><strong>Best Sugargoo Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=best_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
+<section class="gd-teaser gd gd-poster" id="how-it-works">
+<h2>How a shopping agent works</h2>
+<p>Before you open a list, know what happens after you click. Four steps, no jargon.</p>
+<ol class="gd-steps"><li><b>Paste the link</b><span>Copy the product link from the Chinese marketplace (for example Taobao, Weidian or 1688) into the agent and pick size and colour. The agent places the order for you.</span></li><li><b>It arrives at the warehouse</b><span>The seller ships inside China to the agent's warehouse. You pay the item price plus China domestic shipping first.</span></li><li><b>Check the QC photos</b><span>The warehouse takes photos of what arrived. Compare them with the listing and decide whether to keep, exchange or return, following that platform's rules.</span></li><li><b>Consolidate and ship abroad</b><span>Once everything has arrived you choose a shipping line, pay international shipping, and the items go out in one parcel.</span></li></ol>
+<p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
+</section>
+
+<footer class="bs-foot"><strong>Best Sugargoo Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=sugargoo&amp;utm_source=best_sugargoo&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>
